@@ -1,0 +1,17 @@
+variant,architecture,feature,base_macro_auc,delta_macro_auc_mean,delta_macro_auc_std,base_macro_f1,delta_macro_f1_mean,delta_macro_f1_std
+omp_25,baseline,signal_ecg,0.7581,0.1814,0.007,0.512,0.1548,0.0073
+omp_25,baseline,meta_all,0.7581,0.0575,0.004,0.512,0.0425,0.0038
+omp_25,baseline,age,0.7581,0.0572,0.004,0.512,0.0419,0.0044
+omp_25,baseline,sex,0.7581,0.0008,0.0009,0.512,-0.0003,0.0019
+omp_25,densenet121,signal_ecg,0.7168,0.104,0.0063,0.4862,0.0861,0.0059
+omp_25,densenet121,meta_all,0.7168,0.097,0.0069,0.4862,0.0682,0.0053
+omp_25,densenet121,age,0.7168,0.1002,0.0062,0.4862,0.0738,0.005
+omp_25,densenet121,sex,0.7168,0.0005,0.002,0.4862,-0.0015,0.0024
+mp_25,baseline,signal_ecg,0.757,0.1732,0.0071,0.5168,0.1495,0.0072
+mp_25,baseline,meta_all,0.757,0.0596,0.0041,0.5168,0.044,0.0039
+mp_25,baseline,age,0.757,0.0601,0.0041,0.5168,0.0442,0.0046
+mp_25,baseline,sex,0.757,0.0005,0.0015,0.5168,0.0008,0.0022
+mp_25,densenet121,signal_ecg,0.7081,0.0862,0.0063,0.4751,0.0543,0.0055
+mp_25,densenet121,meta_all,0.7081,0.1094,0.0076,0.4751,0.0896,0.0057
+mp_25,densenet121,age,0.7081,0.1112,0.0066,0.4751,0.0924,0.0059
+mp_25,densenet121,sex,0.7081,0.0033,0.0022,0.4751,-0.0015,0.0026
