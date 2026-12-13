@@ -1,0 +1,18 @@
+{
+  "variant": "mp_25",
+  "best_trial_number": 20,
+  "best_val_auc": 0.7903,
+  "best_params": {
+    "base_filters": 64,
+    "kernel_width": 5,
+    "meta_units": 32,
+    "fusion_units": 64,
+    "dropout_rate": 0.25,
+    "learning_rate": 0.00045043933420997443,
+    "focal_gamma": 2.0,
+    "batch_size": 32
+  },
+  "n_trials_total": 25,
+  "n_trials_completed": 22,
+  "n_trials_pruned": 3
+}
